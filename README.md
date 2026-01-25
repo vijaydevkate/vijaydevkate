@@ -21,23 +21,13 @@
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
----
-
-## 🚀 Featured Projects
-
-### 📚 **BookStore**
-Full-stack MERN e-commerce demo for books 📘  
-**Tech:** React, Node.js, Express, MongoDB, TailwindCSS  
-🔗 *Add live link if hosted*  
-
 
 ---
 
 ## 📫 Let’s Connect
 
 📫 Email: *vijaycdevkate@gmail.com*  
-🔗 LinkedIn: *https://www.linkedin.com/in/vijay-devkate-12069a179/)*  
-**vijaydevkate/vijaydevkate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔗 LinkedIn: *https://www.linkedin.com/in/vijay-devkate-12069a179/*  
 
 Here are some ideas to get you started:
 
