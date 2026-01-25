@@ -30,18 +30,13 @@ Full-stack MERN e-commerce demo for books 📘
 **Tech:** React, Node.js, Express, MongoDB, TailwindCSS  
 🔗 *Add live link if hosted*  
 
-### 🧠 **Resources-for-DSA**
-Curated collection of data structures & algorithm resources — helpful for learners. :contentReference[oaicite:10]{index=10}
-
-### 🧑‍💻 **Coding Challenges by John Crickett**
-Solutions for algorithmic coding problems. :contentReference[oaicite:11]{index=11}
 
 ---
 
 ## 📫 Let’s Connect
 
 📫 Email: *vijaycdevkate@gmail.com*  
-🔗 LinkedIn: *[ ](https://www.linkedin.com/in/vijay-devkate-12069a179/)*  
+🔗 LinkedIn: *https://www.linkedin.com/in/vijay-devkate-12069a179/)*  
 **vijaydevkate/vijaydevkate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
